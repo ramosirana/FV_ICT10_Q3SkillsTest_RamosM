@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&family=Atkinson+Hyperlegible+Next:ital,wght@0,200..800;1,200..800&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
+    <title>uhhh</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Alan Sans;
+            background-color: aliceblue;
+        }
+
+        #idk {
+            background: white;
+            padding: 40px;
+            border-radius: 40px;
+            width: 380px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            border: 6px solid;
+            border-color: rgb(191, 172, 175);
+        }
+    </style>
+</head>
+<body>
+<br>
+<h1>SIGN UP</h1>
+<br>
+<div id="idk" class="container-fluid">
+    <br>
+    <p>Full Name:</p>
+    <input type="text" id="fname" class="form-control" placeholder="Full Name"> <br>
+    <p>Username:</p>
+    <input type="text" id="user" class="form-control" placeholder="Username"> <br>
+    <p>Password:</p>
+    <input type="password" id="pass" class="form-control" placeholder="Password"> <br>
+    <button class="btn btn-signup" py-click="result">SIGN UP</button>
+    <p id="output"></p>
+</div>
+<script type="py" src="main.py"></script>
+</body>
+</html>
